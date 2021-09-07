@@ -1,1 +1,2 @@
-## Welcome to the mygihubproject wiki! here you can find too many information about the project and how to use it
+ # Introducción a las wikis de GitHub
+Las Wikis son simples documentos que podemos crear en nuestro repositorio para informar y ayudar a las diferentes personas que están haciendo uso de nuestro proyecto, siendo este un posible solución a no poder alojar un sitio web con la información necesaria y para que este llegue a demás personas
